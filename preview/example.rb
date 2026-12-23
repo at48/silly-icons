@@ -1,0 +1,1 @@
+puts "Silly Icons preview"

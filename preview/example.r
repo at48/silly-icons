@@ -1,0 +1,1 @@
+message("Silly Icons preview")
