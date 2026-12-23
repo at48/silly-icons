@@ -3,6 +3,9 @@ A collection of wonderfully silly, questionably professional, hand-drawn icons f
 
 Every single one of them contains the distinct vibe, adding a little bit of charm to your mundane work.
 
+## Licensing
+All artwork is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en). The code (jsons and stuff) is all public domain.
+
 ## Features
 - 100% hand-drawn icons.
 - Custom icons for popular languages.
@@ -24,6 +27,8 @@ npx.cmd @vscode/vsce package
 
 This creates a `.vsix` package in the project folder. On macOS or Linux, use
 `npx @vscode/vsce package` instead.
+
+After the `.vsix` builds just go to `Extensions > ... > Install from VSIX...`
 
 ## Support Me
 You can send me sum BTC here: `bc1q2hyx0h8eua4sky674s6nvjsul45ktmevd05w3n`
