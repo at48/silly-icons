@@ -204,6 +204,42 @@
     "_security_doc": {
       "iconPath": "../icons/security.md.png"
     },
+    "_changelog": {
+      "iconPath": "../icons/changelog.png"
+    },
+    "_prisma": {
+      "iconPath": "../icons/prisma.png"
+    },
+    "_folder_core": {
+      "iconPath": "../icons/folders/core/folder.png"
+    },
+    "_folder_core_open": {
+      "iconPath": "../icons/folders/core/folder-open.png"
+    },
+    "_folder_hooks": {
+      "iconPath": "../icons/folders/hook.hooks/folder.png"
+    },
+    "_folder_hooks_open": {
+      "iconPath": "../icons/folders/hook.hooks/folder-open.png"
+    },
+    "_folder_lib": {
+      "iconPath": "../icons/folders/lib/folder.png"
+    },
+    "_folder_lib_open": {
+      "iconPath": "../icons/folders/lib/folder-open.png"
+    },
+    "_folder_plugins": {
+      "iconPath": "../icons/folders/plugin.plugins/folder.png"
+    },
+    "_folder_plugins_open": {
+      "iconPath": "../icons/folders/plugin.plugins/folder-open.png"
+    },
+    "_folder_themes": {
+      "iconPath": "../icons/folders/theme.themes/folder.png"
+    },
+    "_folder_themes_open": {
+      "iconPath": "../icons/folders/theme.themes/folder-open.png"
+    },
     "_folder_assets": {
       "iconPath": "../icons/folders/assets/folder.png"
     },
@@ -505,6 +541,9 @@
     "pyi": "_python",
     "rs": "_rust",
     "sql": "_sql",
+    "sqlite": "_sql",
+    "sqlite3": "_sql",
+    "prisma": "_prisma",
     "json": "_json",
     "jsonc": "_json",
     "yaml": "_yaml",
@@ -541,6 +580,15 @@
     "PULL_REQUEST_TEMPLATE.md": "_github",
     "SECURITY.md": "_security_doc",
     "security.md": "_security_doc",
+    "CHANGELOG": "_changelog",
+    "CHANGELOG.md": "_changelog",
+    "CHANGELOG.txt": "_changelog",
+    "CHANGELOG.rst": "_changelog",
+    "changelog": "_changelog",
+    "changelog.md": "_changelog",
+    "changelog.txt": "_changelog",
+    "changelog.rst": "_changelog",
+    "schema.prisma": "_prisma",
     "SUPPORT.md": "_github",
     ".vscodeignore": "_vscode",
     ".env": "_env",
@@ -638,6 +686,16 @@
     ".github": "_folder_github",
     ".vscode": "_folder_vscode",
     ".vscode-test": "_vscode",
+    "core": "_folder_core",
+    "hooks": "_folder_hooks",
+    "hook": "_folder_hooks",
+    "lib": "_folder_lib",
+    "vendor": "_folder_lib",
+    "vendors": "_folder_lib",
+    "plugins": "_folder_plugins",
+    "plugin": "_folder_plugins",
+    "themes": "_folder_themes",
+    "theme": "_folder_themes",
     "assets": "_folder_assets",
     "app": "_folder_app",
     "application": "_folder_app",
@@ -725,6 +783,16 @@
     ".github": "_folder_github_open",
     ".vscode": "_folder_vscode_open",
     ".vscode-test": "_vscode",
+    "core": "_folder_core_open",
+    "hooks": "_folder_hooks_open",
+    "hook": "_folder_hooks_open",
+    "lib": "_folder_lib_open",
+    "vendor": "_folder_lib_open",
+    "vendors": "_folder_lib_open",
+    "plugins": "_folder_plugins_open",
+    "plugin": "_folder_plugins_open",
+    "themes": "_folder_themes_open",
+    "theme": "_folder_themes_open",
     "assets": "_folder_assets_open",
     "app": "_folder_app_open",
     "application": "_folder_app_open",
