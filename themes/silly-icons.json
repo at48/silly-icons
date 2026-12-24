@@ -172,7 +172,7 @@
       "iconPath": "../icons/Cargotoml.png"
     },
     "_ipynb": {
-      "iconPath": "../icons/folders/linux.ubuntu.deb.debian/ipynb.png"
+      "iconPath": "../icons/ipynb.png"
     },
     "_pyproject_toml": {
       "iconPath": "../icons/pyprojecttoml.png"
@@ -295,10 +295,22 @@
       "iconPath": "../icons/folders/github/folder-open.png"
     },
     "_folder_linux": {
-      "iconPath": "../icons/folders/linux.ubuntu.deb.debian/folder.png"
+      "iconPath": "../icons/folders/linux.ubuntu.deb.debian.distro/folder.png"
     },
     "_folder_linux_open": {
-      "iconPath": "../icons/folders/linux.ubuntu.deb.debian/folder-open.png"
+      "iconPath": "../icons/folders/linux.ubuntu.deb.debian.distro/folder-open.png"
+    },
+    "_folder_node": {
+      "iconPath": "../icons/folders/node/folder.png"
+    },
+    "_folder_node_open": {
+      "iconPath": "../icons/folders/node/folder-open.png"
+    },
+    "_folder_repo": {
+      "iconPath": "../icons/folders/repo.repository/folder.png"
+    },
+    "_folder_repo_open": {
+      "iconPath": "../icons/folders/repo.repository/folder-open.png"
     },
     "_folder_main": {
       "iconPath": "../icons/folders/main/folder.png"
@@ -660,6 +672,11 @@
     "ubuntu": "_folder_linux",
     "deb": "_folder_linux",
     "debian": "_folder_linux",
+    "distro": "_folder_linux",
+    "node": "_folder_node",
+    "node_modules": "_folder_node",
+    "repo": "_folder_repo",
+    "repository": "_folder_repo",
     "main": "_folder_main",
     "preview": "_folder_preview",
     "backup": "_folder_backup",
@@ -742,6 +759,11 @@
     "ubuntu": "_folder_linux_open",
     "deb": "_folder_linux_open",
     "debian": "_folder_linux_open",
+    "distro": "_folder_linux_open",
+    "node": "_folder_node_open",
+    "node_modules": "_folder_node_open",
+    "repo": "_folder_repo_open",
+    "repository": "_folder_repo_open",
     "main": "_folder_main_open",
     "preview": "_folder_preview_open",
     "backup": "_folder_backup_open",
