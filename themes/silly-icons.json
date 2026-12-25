@@ -210,6 +210,27 @@
     "_prisma": {
       "iconPath": "../icons/prisma.png"
     },
+    "_gradle": {
+      "iconPath": "../icons/gradle.png"
+    },
+    "_dart": {
+      "iconPath": "../icons/dart.png"
+    },
+    "_kotlin": {
+      "iconPath": "../icons/kotlin.png"
+    },
+    "_kubernetes_yaml": {
+      "iconPath": "../icons/kubernetesyaml.png"
+    },
+    "_swift": {
+      "iconPath": "../icons/swift.png"
+    },
+    "_zig": {
+      "iconPath": "../icons/zig.png"
+    },
+    "_zip": {
+      "iconPath": "../icons/zip.png"
+    },
     "_folder_core": {
       "iconPath": "../icons/folders/core/folder.png"
     },
@@ -239,6 +260,90 @@
     },
     "_folder_themes_open": {
       "iconPath": "../icons/folders/theme.themes/folder-open.png"
+    },
+    "_folder_example": {
+      "iconPath": "../icons/folders/example/folder.png"
+    },
+    "_folder_example_open": {
+      "iconPath": "../icons/folders/example/folder-open.png"
+    },
+    "_folder_template": {
+      "iconPath": "../icons/folders/template/folder.png"
+    },
+    "_folder_template_open": {
+      "iconPath": "../icons/folders/template/folder-open.png"
+    },
+    "_folder_api": {
+      "iconPath": "../icons/folders/api.apis/folder.png"
+    },
+    "_folder_api_open": {
+      "iconPath": "../icons/folders/api.apis/folder-open.png"
+    },
+    "_folder_models": {
+      "iconPath": "../icons/folders/models/folder.png"
+    },
+    "_folder_models_open": {
+      "iconPath": "../icons/folders/models/folder-open.png"
+    },
+    "_folder_routes": {
+      "iconPath": "../icons/folders/routes/folder.png"
+    },
+    "_folder_routes_open": {
+      "iconPath": "../icons/folders/routes/folder-open.png"
+    },
+    "_folder_contracts": {
+      "iconPath": "../icons/folders/contract.contracts/folder.png"
+    },
+    "_folder_contracts_open": {
+      "iconPath": "../icons/folders/contract.contracts/folder-open.png"
+    },
+    "_folder_dist": {
+      "iconPath": "../icons/folders/dist.build/folder.png"
+    },
+    "_folder_dist_open": {
+      "iconPath": "../icons/folders/dist.build/folder-open.png"
+    },
+    "_folder_generated": {
+      "iconPath": "../icons/folders/generated/folder.png"
+    },
+    "_folder_generated_open": {
+      "iconPath": "../icons/folders/generated/folder-open.png"
+    },
+    "_folder_pages": {
+      "iconPath": "../icons/folders/page.pages/folder.png"
+    },
+    "_folder_pages_open": {
+      "iconPath": "../icons/folders/page.pages/folder-open.png"
+    },
+    "_folder_schemas": {
+      "iconPath": "../icons/folders/schemas/folder.png"
+    },
+    "_folder_schemas_open": {
+      "iconPath": "../icons/folders/schemas/folder-open.png"
+    },
+    "_folder_fixtures": {
+      "iconPath": "../icons/folders/fixture.fixtures/folder.png"
+    },
+    "_folder_fixtures_open": {
+      "iconPath": "../icons/folders/fixture.fixtures/folder-open.png"
+    },
+    "_folder_migrations": {
+      "iconPath": "../icons/folders/migrations/folder.png"
+    },
+    "_folder_migrations_open": {
+      "iconPath": "../icons/folders/migrations/folder-open.png"
+    },
+    "_folder_specs": {
+      "iconPath": "../icons/folders/specs/folder.png"
+    },
+    "_folder_specs_open": {
+      "iconPath": "../icons/folders/specs/folder-open.png"
+    },
+    "_folder_translations": {
+      "iconPath": "../icons/folders/translations.translation.translate/folder.png"
+    },
+    "_folder_translations_open": {
+      "iconPath": "../icons/folders/translations.translation.translate/folder-open.png"
     },
     "_folder_assets": {
       "iconPath": "../icons/folders/assets/folder.png"
@@ -544,6 +649,14 @@
     "sqlite": "_sql",
     "sqlite3": "_sql",
     "prisma": "_prisma",
+    "gradle": "_gradle",
+    "dart": "_dart",
+    "kt": "_kotlin",
+    "kts": "_kotlin",
+    "swift": "_swift",
+    "zig": "_zig",
+    "zip": "_zip",
+    "zipx": "_zip",
     "json": "_json",
     "jsonc": "_json",
     "yaml": "_yaml",
@@ -589,6 +702,14 @@
     "changelog.txt": "_changelog",
     "changelog.rst": "_changelog",
     "schema.prisma": "_prisma",
+    "build.gradle": "_gradle",
+    "build.gradle.kts": "_gradle",
+    "settings.gradle": "_gradle",
+    "settings.gradle.kts": "_gradle",
+    "kubernetes.yaml": "_kubernetes_yaml",
+    "kubernetes.yml": "_kubernetes_yaml",
+    "k8s.yaml": "_kubernetes_yaml",
+    "k8s.yml": "_kubernetes_yaml",
     "SUPPORT.md": "_github",
     ".vscodeignore": "_vscode",
     ".env": "_env",
@@ -696,6 +817,35 @@
     "plugin": "_folder_plugins",
     "themes": "_folder_themes",
     "theme": "_folder_themes",
+    "examples": "_folder_example",
+    "example": "_folder_example",
+    "templates": "_folder_template",
+    "template": "_folder_template",
+    "apis": "_folder_api",
+    "api": "_folder_api",
+    "models": "_folder_models",
+    "model": "_folder_models",
+    "routes": "_folder_routes",
+    "route": "_folder_routes",
+    "contracts": "_folder_contracts",
+    "contract": "_folder_contracts",
+    "dist": "_folder_dist",
+    "build": "_folder_dist",
+    "out": "_folder_dist",
+    "generated": "_folder_generated",
+    "pages": "_folder_pages",
+    "page": "_folder_pages",
+    "schemas": "_folder_schemas",
+    "schema": "_folder_schemas",
+    "fixtures": "_folder_fixtures",
+    "fixture": "_folder_fixtures",
+    "migrations": "_folder_migrations",
+    "migration": "_folder_migrations",
+    "specs": "_folder_specs",
+    "spec": "_folder_specs",
+    "translations": "_folder_translations",
+    "translation": "_folder_translations",
+    "translate": "_folder_translations",
     "assets": "_folder_assets",
     "app": "_folder_app",
     "application": "_folder_app",
@@ -793,6 +943,35 @@
     "plugin": "_folder_plugins_open",
     "themes": "_folder_themes_open",
     "theme": "_folder_themes_open",
+    "examples": "_folder_example_open",
+    "example": "_folder_example_open",
+    "templates": "_folder_template_open",
+    "template": "_folder_template_open",
+    "apis": "_folder_api_open",
+    "api": "_folder_api_open",
+    "models": "_folder_models_open",
+    "model": "_folder_models_open",
+    "routes": "_folder_routes_open",
+    "route": "_folder_routes_open",
+    "contracts": "_folder_contracts_open",
+    "contract": "_folder_contracts_open",
+    "dist": "_folder_dist_open",
+    "build": "_folder_dist_open",
+    "out": "_folder_dist_open",
+    "generated": "_folder_generated_open",
+    "pages": "_folder_pages_open",
+    "page": "_folder_pages_open",
+    "schemas": "_folder_schemas_open",
+    "schema": "_folder_schemas_open",
+    "fixtures": "_folder_fixtures_open",
+    "fixture": "_folder_fixtures_open",
+    "migrations": "_folder_migrations_open",
+    "migration": "_folder_migrations_open",
+    "specs": "_folder_specs_open",
+    "spec": "_folder_specs_open",
+    "translations": "_folder_translations_open",
+    "translation": "_folder_translations_open",
+    "translate": "_folder_translations_open",
     "assets": "_folder_assets_open",
     "app": "_folder_app_open",
     "application": "_folder_app_open",
