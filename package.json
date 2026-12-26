@@ -2,7 +2,7 @@
   "name": "silly-icons",
   "displayName": "Silly Icons",
   "description": "A playful file and folder icon theme for Visual Studio Code.",
-  "version": "0.1.35",
+  "version": "0.1.36",
   "publisher": "silly-icons",
   "engines": {
     "vscode": "^1.80.0"

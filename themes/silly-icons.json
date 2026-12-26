@@ -238,6 +238,7 @@
     "csv": "_csv",
     "tsv": "_tsv",
     "gitignore": "_git",
+    "gitkeep": "_git",
     "gitattributes": "_git",
     "gitmodules": "_git",
     "gitconfig": "_git",
