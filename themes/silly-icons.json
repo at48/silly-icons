@@ -1,558 +1,226 @@
 {
   "iconDefinitions": {
-    "_default_file": {
-      "iconPath": "../icons/file.png"
-    },
-    "_text": {
-      "iconPath": "../icons/Text.png"
-    },
-    "_folder": {
-      "iconPath": "../icons/folders/default/folder.png"
-    },
-    "_folder_open": {
-      "iconPath": "../icons/folders/default/folder-open.png"
-    },
-    "_c": {
-      "iconPath": "../icons/C.png"
-    },
-    "_cpp": {
-      "iconPath": "../icons/Cpp.png"
-    },
-    "_csharp": {
-      "iconPath": "../icons/Cs.png"
-    },
-    "_go": {
-      "iconPath": "../icons/Go.png"
-    },
-    "_go_mod": {
-      "iconPath": "../icons/go.mod.png"
-    },
-    "_go_sum": {
-      "iconPath": "../icons/go.sum.png"
-    },
-    "_html": {
-      "iconPath": "../icons/Html.png"
-    },
-    "_index_html": {
-      "iconPath": "../icons/index.html.png"
-    },
-    "_css": {
-      "iconPath": "../icons/css.png"
-    },
-    "_git": {
-      "iconPath": "../icons/git.png"
-    },
-    "_image": {
-      "iconPath": "../icons/Image.png"
-    },
-    "_java": {
-      "iconPath": "../icons/Java.png"
-    },
-    "_license": {
-      "iconPath": "../icons/License.png"
-    },
-    "_markdown": {
-      "iconPath": "../icons/Markdown.png"
-    },
-    "_python": {
-      "iconPath": "../icons/Py.png"
-    },
-    "_readme": {
-      "iconPath": "../icons/Readme.png"
-    },
-    "_rust": {
-      "iconPath": "../icons/Rust.png"
-    },
-    "_sql": {
-      "iconPath": "../icons/Sql.png"
-    },
-    "_csv": {
-      "iconPath": "../icons/csv.png"
-    },
-    "_env": {
-      "iconPath": "../icons/env.png"
-    },
-    "_env_example": {
-      "iconPath": "../icons/env.example.png"
-    },
-    "_env_secrets": {
-      "iconPath": "../icons/env.secrets.png"
-    },
-    "_javascript": {
-      "iconPath": "../icons/javascript.png"
-    },
-    "_json": {
-      "iconPath": "../icons/json.png"
-    },
-    "_yaml": {
-      "iconPath": "../icons/yaml.png"
-    },
-    "_object": {
-      "iconPath": "../icons/object.png"
-    },
-    "_svg": {
-      "iconPath": "../icons/svg.png"
-    },
-    "_pdf": {
-      "iconPath": "../icons/pdf.png"
-    },
-    "_audio": {
-      "iconPath": "../icons/audio.png"
-    },
-    "_github": {
-      "iconPath": "../icons/github.png"
-    },
-    "_lua": {
-      "iconPath": "../icons/Lua.png"
-    },
-    "_php": {
-      "iconPath": "../icons/php.png"
-    },
-    "_robots": {
-      "iconPath": "../icons/robots.txt.png"
-    },
-    "_typescript": {
-      "iconPath": "../icons/typescript.png"
-    },
-    "_video": {
-      "iconPath": "../icons/video.png"
-    },
-    "_vscode": {
-      "iconPath": "../icons/vscode.png"
-    },
-    "_console": {
-      "iconPath": "../icons/console.png"
-    },
-    "_dockerfile": {
-      "iconPath": "../icons/dockerfile.png"
-    },
-    "_ico": {
-      "iconPath": "../icons/ico.png"
-    },
-    "_node": {
-      "iconPath": "../icons/node.png"
-    },
-    "_npm": {
-      "iconPath": "../icons/npm.png"
-    },
-    "_powershell": {
-      "iconPath": "../icons/powershell.png"
-    },
-    "_r": {
-      "iconPath": "../icons/r.png"
-    },
-    "_react": {
-      "iconPath": "../icons/react.png"
-    },
-    "_ruby": {
-      "iconPath": "../icons/ruby.png"
-    },
-    "_lock": {
-      "iconPath": "../icons/lock.png"
-    },
-    "_makefile": {
-      "iconPath": "../icons/makefile.png"
-    },
-    "_prettier": {
-      "iconPath": "../icons/prettier.png"
-    },
-    "_contributing": {
-      "iconPath": "../icons/contributing.png"
-    },
-    "_exe": {
-      "iconPath": "../icons/exe.png"
-    },
-    "_todo": {
-      "iconPath": "../icons/todo.txt.md.png"
-    },
-    "_astro": {
-      "iconPath": "../icons/astro.png"
-    },
-    "_cargo_toml": {
-      "iconPath": "../icons/Cargotoml.png"
-    },
-    "_ipynb": {
-      "iconPath": "../icons/ipynb.png"
-    },
-    "_pyproject_toml": {
-      "iconPath": "../icons/pyprojecttoml.png"
-    },
-    "_svelte": {
-      "iconPath": "../icons/svelte.png"
-    },
-    "_toml": {
-      "iconPath": "../icons/toml.png"
-    },
-    "_vue": {
-      "iconPath": "../icons/vue.png"
-    },
-    "_editorconfig": {
-      "iconPath": "../icons/editorconfig.png"
-    },
-    "_gitlab_ci": {
-      "iconPath": "../icons/gitlab-ci-yml.png"
-    },
-    "_ini": {
-      "iconPath": "../icons/ini.png"
-    },
-    "_jenkinsfile": {
-      "iconPath": "../icons/jenkinsfile.png"
-    },
-    "_xml": {
-      "iconPath": "../icons/xml.png"
-    },
-    "_security_doc": {
-      "iconPath": "../icons/security.md.png"
-    },
-    "_changelog": {
-      "iconPath": "../icons/changelog.png"
-    },
-    "_prisma": {
-      "iconPath": "../icons/prisma.png"
-    },
-    "_gradle": {
-      "iconPath": "../icons/gradle.png"
-    },
-    "_dart": {
-      "iconPath": "../icons/dart.png"
-    },
-    "_kotlin": {
-      "iconPath": "../icons/kotlin.png"
-    },
-    "_kubernetes_yaml": {
-      "iconPath": "../icons/kubernetesyaml.png"
-    },
-    "_swift": {
-      "iconPath": "../icons/swift.png"
-    },
-    "_zig": {
-      "iconPath": "../icons/zig.png"
-    },
-    "_zip": {
-      "iconPath": "../icons/zip.png"
-    },
-    "_folder_core": {
-      "iconPath": "../icons/folders/core/folder.png"
-    },
-    "_folder_core_open": {
-      "iconPath": "../icons/folders/core/folder-open.png"
-    },
-    "_folder_hooks": {
-      "iconPath": "../icons/folders/hook.hooks/folder.png"
-    },
-    "_folder_hooks_open": {
-      "iconPath": "../icons/folders/hook.hooks/folder-open.png"
-    },
-    "_folder_lib": {
-      "iconPath": "../icons/folders/lib/folder.png"
-    },
-    "_folder_lib_open": {
-      "iconPath": "../icons/folders/lib/folder-open.png"
-    },
-    "_folder_plugins": {
-      "iconPath": "../icons/folders/plugin.plugins/folder.png"
-    },
-    "_folder_plugins_open": {
-      "iconPath": "../icons/folders/plugin.plugins/folder-open.png"
-    },
-    "_folder_themes": {
-      "iconPath": "../icons/folders/theme.themes/folder.png"
-    },
-    "_folder_themes_open": {
-      "iconPath": "../icons/folders/theme.themes/folder-open.png"
-    },
-    "_folder_example": {
-      "iconPath": "../icons/folders/example/folder.png"
-    },
-    "_folder_example_open": {
-      "iconPath": "../icons/folders/example/folder-open.png"
-    },
-    "_folder_template": {
-      "iconPath": "../icons/folders/template/folder.png"
-    },
-    "_folder_template_open": {
-      "iconPath": "../icons/folders/template/folder-open.png"
-    },
-    "_folder_api": {
-      "iconPath": "../icons/folders/api.apis/folder.png"
-    },
-    "_folder_api_open": {
-      "iconPath": "../icons/folders/api.apis/folder-open.png"
-    },
-    "_folder_models": {
-      "iconPath": "../icons/folders/models/folder.png"
-    },
-    "_folder_models_open": {
-      "iconPath": "../icons/folders/models/folder-open.png"
-    },
-    "_folder_routes": {
-      "iconPath": "../icons/folders/routes/folder.png"
-    },
-    "_folder_routes_open": {
-      "iconPath": "../icons/folders/routes/folder-open.png"
-    },
-    "_folder_contracts": {
-      "iconPath": "../icons/folders/contract.contracts/folder.png"
-    },
-    "_folder_contracts_open": {
-      "iconPath": "../icons/folders/contract.contracts/folder-open.png"
-    },
-    "_folder_dist": {
-      "iconPath": "../icons/folders/dist.build/folder.png"
-    },
-    "_folder_dist_open": {
-      "iconPath": "../icons/folders/dist.build/folder-open.png"
-    },
-    "_folder_generated": {
-      "iconPath": "../icons/folders/generated/folder.png"
-    },
-    "_folder_generated_open": {
-      "iconPath": "../icons/folders/generated/folder-open.png"
-    },
-    "_folder_pages": {
-      "iconPath": "../icons/folders/page.pages/folder.png"
-    },
-    "_folder_pages_open": {
-      "iconPath": "../icons/folders/page.pages/folder-open.png"
-    },
-    "_folder_schemas": {
-      "iconPath": "../icons/folders/schemas/folder.png"
-    },
-    "_folder_schemas_open": {
-      "iconPath": "../icons/folders/schemas/folder-open.png"
-    },
-    "_folder_fixtures": {
-      "iconPath": "../icons/folders/fixture.fixtures/folder.png"
-    },
-    "_folder_fixtures_open": {
-      "iconPath": "../icons/folders/fixture.fixtures/folder-open.png"
-    },
-    "_folder_migrations": {
-      "iconPath": "../icons/folders/migrations/folder.png"
-    },
-    "_folder_migrations_open": {
-      "iconPath": "../icons/folders/migrations/folder-open.png"
-    },
-    "_folder_specs": {
-      "iconPath": "../icons/folders/specs/folder.png"
-    },
-    "_folder_specs_open": {
-      "iconPath": "../icons/folders/specs/folder-open.png"
-    },
-    "_folder_translations": {
-      "iconPath": "../icons/folders/translations.translation.translate/folder.png"
-    },
-    "_folder_translations_open": {
-      "iconPath": "../icons/folders/translations.translation.translate/folder-open.png"
-    },
-    "_folder_assets": {
-      "iconPath": "../icons/folders/assets/folder.png"
-    },
-    "_folder_assets_open": {
-      "iconPath": "../icons/folders/assets/folder-open.png"
-    },
-    "_folder_components": {
-      "iconPath": "../icons/folders/components/folder.png"
-    },
-    "_folder_components_open": {
-      "iconPath": "../icons/folders/components/folder-open.png"
-    },
-    "_folder_docs": {
-      "iconPath": "../icons/folders/docs.doc.document.documents.documentation/folder.png"
-    },
-    "_folder_docs_open": {
-      "iconPath": "../icons/folders/docs.doc.document.documents.documentation/folder-open.png"
-    },
-    "_folder_tests": {
-      "iconPath": "../icons/folders/test.tests/folder.png"
-    },
-    "_folder_tests_open": {
-      "iconPath": "../icons/folders/test.tests/folder-open.png"
-    },
-    "_folder_public": {
-      "iconPath": "../icons/folders/public/folder.png"
-    },
-    "_folder_public_open": {
-      "iconPath": "../icons/folders/public/folder-open.png"
-    },
-    "_folder_scripts": {
-      "iconPath": "../icons/folders/script.scripts/folder.png"
-    },
-    "_folder_scripts_open": {
-      "iconPath": "../icons/folders/script.scripts/folder-open.png"
-    },
-    "_folder_app": {
-      "iconPath": "../icons/folders/app.application/folder.png"
-    },
-    "_folder_app_open": {
-      "iconPath": "../icons/folders/app.application/folder-open.png"
-    },
-    "_folder_binary": {
-      "iconPath": "../icons/folders/binary.binaries.product.compiled.bin/folder.png"
-    },
-    "_folder_binary_open": {
-      "iconPath": "../icons/folders/binary.binaries.product.compiled.bin/folder-open.png"
-    },
-    "_folder_encryption": {
-      "iconPath": "../icons/folders/encrpytion.e2e.security/folder.png"
-    },
-    "_folder_encryption_open": {
-      "iconPath": "../icons/folders/encrpytion.e2e.security/folder-open.png"
-    },
-    "_folder_python": {
-      "iconPath": "../icons/folders/python/folder.png"
-    },
-    "_folder_python_open": {
-      "iconPath": "../icons/folders/python/folder-open.png"
-    },
-    "_folder_backend": {
-      "iconPath": "../icons/folders/backend.server/folder.png"
-    },
-    "_folder_backend_open": {
-      "iconPath": "../icons/folders/backend.server/folder-open.png"
-    },
-    "_folder_data": {
-      "iconPath": "../icons/folders/data.datastores/folder.png"
-    },
-    "_folder_data_open": {
-      "iconPath": "../icons/folders/data.datastores/folder-open.png"
-    },
-    "_folder_font": {
-      "iconPath": "../icons/folders/font.fonts/folder.png"
-    },
-    "_folder_font_open": {
-      "iconPath": "../icons/folders/font.fonts/folder-open.png"
-    },
-    "_folder_git": {
-      "iconPath": "../icons/folders/git/folder.png"
-    },
-    "_folder_git_open": {
-      "iconPath": "../icons/folders/git/folder-open.png"
-    },
-    "_folder_github": {
-      "iconPath": "../icons/folders/github/folder.png"
-    },
-    "_folder_github_open": {
-      "iconPath": "../icons/folders/github/folder-open.png"
-    },
-    "_folder_linux": {
-      "iconPath": "../icons/folders/linux.ubuntu.deb.debian.distro/folder.png"
-    },
-    "_folder_linux_open": {
-      "iconPath": "../icons/folders/linux.ubuntu.deb.debian.distro/folder-open.png"
-    },
-    "_folder_node": {
-      "iconPath": "../icons/folders/node/folder.png"
-    },
-    "_folder_node_open": {
-      "iconPath": "../icons/folders/node/folder-open.png"
-    },
-    "_folder_repo": {
-      "iconPath": "../icons/folders/repo.repository/folder.png"
-    },
-    "_folder_repo_open": {
-      "iconPath": "../icons/folders/repo.repository/folder-open.png"
-    },
-    "_folder_main": {
-      "iconPath": "../icons/folders/main/folder.png"
-    },
-    "_folder_main_open": {
-      "iconPath": "../icons/folders/main/folder-open.png"
-    },
-    "_folder_preview": {
-      "iconPath": "../icons/folders/preview/folder.png"
-    },
-    "_folder_preview_open": {
-      "iconPath": "../icons/folders/preview/folder-open.png"
-    },
-    "_folder_admin": {
-      "iconPath": "../icons/folders/admin.administration.admins/folder.png"
-    },
-    "_folder_admin_open": {
-      "iconPath": "../icons/folders/admin.administration.admins/folder-open.png"
-    },
-    "_folder_bots": {
-      "iconPath": "../icons/folders/bots.agents.ai.wtv/folder.png"
-    },
-    "_folder_bots_open": {
-      "iconPath": "../icons/folders/bots.agents.ai.wtv/folder-open.png"
-    },
-    "_folder_front": {
-      "iconPath": "../icons/folders/front.frontend.client/folder.png"
-    },
-    "_folder_front_open": {
-      "iconPath": "../icons/folders/front.frontend.client/folder-open.png"
-    },
-    "_folder_images": {
-      "iconPath": "../icons/folders/images.icons.imgs/folder.png"
-    },
-    "_folder_images_open": {
-      "iconPath": "../icons/folders/images.icons.imgs/folder-open.png"
-    },
-    "_folder_media": {
-      "iconPath": "../icons/folders/media.videos.video/folder.png"
-    },
-    "_folder_media_open": {
-      "iconPath": "../icons/folders/media.videos.video/folder-open.png"
-    },
-    "_folder_audio": {
-      "iconPath": "../icons/folders/audio.sfx.music.sound.sounds/folder.png"
-    },
-    "_folder_audio_open": {
-      "iconPath": "../icons/folders/audio.sfx.music.sound.sounds/folder-open.png"
-    },
-    "_folder_settings": {
-      "iconPath": "../icons/folders/settings.configs.configurations/folder.png"
-    },
-    "_folder_settings_open": {
-      "iconPath": "../icons/folders/settings.configs.configurations/folder-open.png"
-    },
-    "_folder_src": {
-      "iconPath": "../icons/folders/src.source/folder.png"
-    },
-    "_folder_src_open": {
-      "iconPath": "../icons/folders/src.source/folder-open.png"
-    },
-    "_folder_utils": {
-      "iconPath": "../icons/folders/utils/folder.png"
-    },
-    "_folder_utils_open": {
-      "iconPath": "../icons/folders/utils/folder-open.png"
-    },
-    "_folder_backup": {
-      "iconPath": "../icons/folders/backup/folder.png"
-    },
-    "_folder_backup_open": {
-      "iconPath": "../icons/folders/backup/folder-open.png"
-    },
-    "_folder_commands": {
-      "iconPath": "../icons/folders/commands.cmds.cmd.cli.command/folder.png"
-    },
-    "_folder_commands_open": {
-      "iconPath": "../icons/folders/commands.cmds.cmd.cli.command/folder-open.png"
-    },
-    "_folder_secrets": {
-      "iconPath": "../icons/folders/secrets.keys.passwords/folder.png"
-    },
-    "_folder_secrets_open": {
-      "iconPath": "../icons/folders/secrets.keys.passwords/folder-open.png"
-    },
-    "_folder_vscode": {
-      "iconPath": "../icons/folders/vscode/folder.png"
-    },
-    "_folder_vscode_open": {
-      "iconPath": "../icons/folders/vscode/folder-open.png"
-    },
-    "_folder_website": {
-      "iconPath": "../icons/folders/website.webpage.site/folder.png"
-    },
-    "_folder_website_open": {
-      "iconPath": "../icons/folders/website.webpage.site/folder-open.png"
-    }
+    "_default_file": { "iconPath": "../icons/file.png" },
+    "_text": { "iconPath": "../icons/Text.png" },
+    "_folder": { "iconPath": "../icons/folders/default/folder.png" },
+    "_folder_open": { "iconPath": "../icons/folders/default/folder-open.png" },
+
+    "_c": { "iconPath": "../icons/C.png" },
+    "_cpp": { "iconPath": "../icons/Cpp.png" },
+    "_csharp": { "iconPath": "../icons/Cs.png" },
+    "_go": { "iconPath": "../icons/Go.png" },
+    "_go_mod": { "iconPath": "../icons/go.mod.png" },
+    "_go_sum": { "iconPath": "../icons/go.sum.png" },
+    "_html": { "iconPath": "../icons/Html.png" },
+    "_index_html": { "iconPath": "../icons/index.html.png" },
+    "_css": { "iconPath": "../icons/css.png" },
+    "_git": { "iconPath": "../icons/git.png" },
+    "_image": { "iconPath": "../icons/Image.png" },
+    "_java": { "iconPath": "../icons/Java.png" },
+    "_license": { "iconPath": "../icons/License.png" },
+    "_map": { "iconPath": "../icons/map.png" },
+    "_markdown": { "iconPath": "../icons/Markdown.png" },
+    "_python": { "iconPath": "../icons/Py.png" },
+    "_readme": { "iconPath": "../icons/Readme.png" },
+    "_rust": { "iconPath": "../icons/Rust.png" },
+    "_sql": { "iconPath": "../icons/Sql.png" },
+    "_csv": { "iconPath": "../icons/csv.png" },
+    "_tsv": { "iconPath": "../icons/tsv.png" },
+    "_env": { "iconPath": "../icons/env.png" },
+    "_env_example": { "iconPath": "../icons/env.example.png" },
+    "_env_secrets": { "iconPath": "../icons/env.secrets.png" },
+    "_javascript": { "iconPath": "../icons/javascript.png" },
+    "_json": { "iconPath": "../icons/json.png" },
+    "_yaml": { "iconPath": "../icons/yaml.png" },
+    "_object": { "iconPath": "../icons/object.png" },
+    "_svg": { "iconPath": "../icons/svg.png" },
+    "_pdf": { "iconPath": "../icons/pdf.png" },
+    "_audio": { "iconPath": "../icons/audio.png" },
+    "_github": { "iconPath": "../icons/github.png" },
+    "_lua": { "iconPath": "../icons/Lua.png" },
+    "_php": { "iconPath": "../icons/php.png" },
+    "_robots": { "iconPath": "../icons/robots.txt.png" },
+    "_typescript": { "iconPath": "../icons/typescript.png" },
+    "_video": { "iconPath": "../icons/video.png" },
+    "_vscode": { "iconPath": "../icons/vscode.png" },
+    "_console": { "iconPath": "../icons/console.png" },
+    "_dockerfile": { "iconPath": "../icons/dockerfile.png" },
+    "_ico": { "iconPath": "../icons/ico.png" },
+    "_node": { "iconPath": "../icons/node.png" },
+    "_npm": { "iconPath": "../icons/npm.png" },
+    "_powershell": { "iconPath": "../icons/powershell.png" },
+    "_r": { "iconPath": "../icons/r.png" },
+    "_react": { "iconPath": "../icons/react.png" },
+    "_ruby": { "iconPath": "../icons/ruby.png" },
+    "_lock": { "iconPath": "../icons/lock.png" },
+    "_makefile": { "iconPath": "../icons/makefile.png" },
+    "_prettier": { "iconPath": "../icons/prettier.png" },
+    "_contributing": { "iconPath": "../icons/contributing.png" },
+    "_exe": { "iconPath": "../icons/exe.png" },
+    "_todo": { "iconPath": "../icons/todo.txt.md.png" },
+    "_astro": { "iconPath": "../icons/astro.png" },
+    "_cargo_toml": { "iconPath": "../icons/Cargotoml.png" },
+    "_ipynb": { "iconPath": "../icons/ipynb.png" },
+    "_pyproject_toml": { "iconPath": "../icons/pyprojecttoml.png" },
+    "_svelte": { "iconPath": "../icons/svelte.png" },
+    "_toml": { "iconPath": "../icons/toml.png" },
+    "_vue": { "iconPath": "../icons/vue.png" },
+    "_editorconfig": { "iconPath": "../icons/editorconfig.png" },
+    "_gitlab_ci": { "iconPath": "../icons/gitlab-ci-yml.png" },
+    "_ini": { "iconPath": "../icons/ini.png" },
+    "_jenkinsfile": { "iconPath": "../icons/jenkinsfile.png" },
+    "_xml": { "iconPath": "../icons/xml.png" },
+    "_security_doc": { "iconPath": "../icons/security.md.png" },
+    "_changelog": { "iconPath": "../icons/changelog.png" },
+    "_prisma": { "iconPath": "../icons/prisma.png" },
+    "_gradle": { "iconPath": "../icons/gradle.png" },
+    "_dart": { "iconPath": "../icons/dart.png" },
+    "_kotlin": { "iconPath": "../icons/kotlin.png" },
+    "_kubernetes_yaml": { "iconPath": "../icons/kubernetesyaml.png" },
+    "_swift": { "iconPath": "../icons/swift.png" },
+    "_zig": { "iconPath": "../icons/zig.png" },
+    "_zip": { "iconPath": "../icons/zip.png" },
+    "_7z": { "iconPath": "../icons/7z.png" },
+    "_bat": { "iconPath": "../icons/bat.png" },
+    "_cmd": { "iconPath": "../icons/cmd.png" },
+    "_dll": { "iconPath": "../icons/dll.png" },
+    "_so": { "iconPath": "../icons/so.png" },
+    "_graphql": { "iconPath": "../icons/graphql.png" },
+    "_protobuf": { "iconPath": "../icons/protobuf.png" },
+    "_wasm": { "iconPath": "../icons/wasm.png" },
+    "_java_class": { "iconPath": "../icons/javaclass.png" },
+    "_java_jar": { "iconPath": "../icons/Javajar.png" },
+    "_dts": { "iconPath": "../icons/d.ts.png" },
+    "_assembly": { "iconPath": "../icons/assembly.png" },
+    "_certificate": { "iconPath": "../icons/certificate.png" },
+    "_diff": { "iconPath": "../icons/diff.png" },
+    "_fsharp": { "iconPath": "../icons/fsharp.png" },
+
+    "_ejs": { "iconPath": "../icons/ejs.png" },
+    "_elixir": { "iconPath": "../icons/elixir.png" },
+    "_haskell": { "iconPath": "../icons/haskell.png" },
+    "_julia": { "iconPath": "../icons/julia.png" },
+    "_msexcel": { "iconPath": "../icons/msexcel.png" },
+    "_msword": { "iconPath": "../icons/msword.png" },
+    "_objectivec": { "iconPath": "../icons/objectivec.png" },
+    "_pascal": { "iconPath": "../icons/pascal.png" },
+    "_perl": { "iconPath": "../icons/perl.png" },
+    "_scala": { "iconPath": "../icons/scala.png" },
+    "_tex": { "iconPath": "../icons/tex.png" },
+    "_ttf": { "iconPath": "../icons/ttf.png" },
+
+    "_folder_core": { "iconPath": "../icons/folders/core/folder.png" },
+    "_folder_core_open": { "iconPath": "../icons/folders/core/folder-open.png" },
+    "_folder_hooks": { "iconPath": "../icons/folders/hook.hooks/folder.png" },
+    "_folder_hooks_open": { "iconPath": "../icons/folders/hook.hooks/folder-open.png" },
+    "_folder_lib": { "iconPath": "../icons/folders/lib/folder.png" },
+    "_folder_lib_open": { "iconPath": "../icons/folders/lib/folder-open.png" },
+    "_folder_plugins": { "iconPath": "../icons/folders/plugin.plugins/folder.png" },
+    "_folder_plugins_open": { "iconPath": "../icons/folders/plugin.plugins/folder-open.png" },
+    "_folder_themes": { "iconPath": "../icons/folders/theme.themes/folder.png" },
+    "_folder_themes_open": { "iconPath": "../icons/folders/theme.themes/folder-open.png" },
+    "_folder_example": { "iconPath": "../icons/folders/example/folder.png" },
+    "_folder_example_open": { "iconPath": "../icons/folders/example/folder-open.png" },
+    "_folder_template": { "iconPath": "../icons/folders/template/folder.png" },
+    "_folder_template_open": { "iconPath": "../icons/folders/template/folder-open.png" },
+    "_folder_api": { "iconPath": "../icons/folders/api.apis/folder.png" },
+    "_folder_api_open": { "iconPath": "../icons/folders/api.apis/folder-open.png" },
+    "_folder_models": { "iconPath": "../icons/folders/models/folder.png" },
+    "_folder_models_open": { "iconPath": "../icons/folders/models/folder-open.png" },
+    "_folder_routes": { "iconPath": "../icons/folders/routes/folder.png" },
+    "_folder_routes_open": { "iconPath": "../icons/folders/routes/folder-open.png" },
+    "_folder_contracts": { "iconPath": "../icons/folders/contract.contracts/folder.png" },
+    "_folder_contracts_open": { "iconPath": "../icons/folders/contract.contracts/folder-open.png" },
+    "_folder_dist": { "iconPath": "../icons/folders/dist.build/folder.png" },
+    "_folder_dist_open": { "iconPath": "../icons/folders/dist.build/folder-open.png" },
+    "_folder_generated": { "iconPath": "../icons/folders/generated/folder.png" },
+    "_folder_generated_open": { "iconPath": "../icons/folders/generated/folder-open.png" },
+    "_folder_pages": { "iconPath": "../icons/folders/page.pages/folder.png" },
+    "_folder_pages_open": { "iconPath": "../icons/folders/page.pages/folder-open.png" },
+    "_folder_schemas": { "iconPath": "../icons/folders/schemas/folder.png" },
+    "_folder_schemas_open": { "iconPath": "../icons/folders/schemas/folder-open.png" },
+    "_folder_fixtures": { "iconPath": "../icons/folders/fixture.fixtures/folder.png" },
+    "_folder_fixtures_open": { "iconPath": "../icons/folders/fixture.fixtures/folder-open.png" },
+    "_folder_migrations": { "iconPath": "../icons/folders/migrations/folder.png" },
+    "_folder_migrations_open": { "iconPath": "../icons/folders/migrations/folder-open.png" },
+    "_folder_specs": { "iconPath": "../icons/folders/specs/folder.png" },
+    "_folder_specs_open": { "iconPath": "../icons/folders/specs/folder-open.png" },
+    "_folder_translations": { "iconPath": "../icons/folders/translations.translation.translate/folder.png" },
+    "_folder_translations_open": { "iconPath": "../icons/folders/translations.translation.translate/folder-open.png" },
+    "_folder_assets": { "iconPath": "../icons/folders/assets/folder.png" },
+    "_folder_assets_open": { "iconPath": "../icons/folders/assets/folder-open.png" },
+    "_folder_components": { "iconPath": "../icons/folders/components/folder.png" },
+    "_folder_components_open": { "iconPath": "../icons/folders/components/folder-open.png" },
+    "_folder_docs": { "iconPath": "../icons/folders/docs.doc.document.documents.documentation/folder.png" },
+    "_folder_docs_open": { "iconPath": "../icons/folders/docs.doc.document.documents.documentation/folder-open.png" },
+    "_folder_tests": { "iconPath": "../icons/folders/test.tests/folder.png" },
+    "_folder_tests_open": { "iconPath": "../icons/folders/test.tests/folder-open.png" },
+    "_folder_public": { "iconPath": "../icons/folders/public/folder.png" },
+    "_folder_public_open": { "iconPath": "../icons/folders/public/folder-open.png" },
+    "_folder_scripts": { "iconPath": "../icons/folders/script.scripts/folder.png" },
+    "_folder_scripts_open": { "iconPath": "../icons/folders/script.scripts/folder-open.png" },
+    "_folder_app": { "iconPath": "../icons/folders/app.application/folder.png" },
+    "_folder_app_open": { "iconPath": "../icons/folders/app.application/folder-open.png" },
+    "_folder_binary": { "iconPath": "../icons/folders/binary.binaries.product.compiled.bin/folder.png" },
+    "_folder_binary_open": { "iconPath": "../icons/folders/binary.binaries.product.compiled.bin/folder-open.png" },
+    "_folder_encryption": { "iconPath": "../icons/folders/encrpytion.e2e.security/folder.png" },
+    "_folder_encryption_open": { "iconPath": "../icons/folders/encrpytion.e2e.security/folder-open.png" },
+    "_folder_python": { "iconPath": "../icons/folders/python/folder.png" },
+    "_folder_python_open": { "iconPath": "../icons/folders/python/folder-open.png" },
+    "_folder_backend": { "iconPath": "../icons/folders/backend.server/folder.png" },
+    "_folder_backend_open": { "iconPath": "../icons/folders/backend.server/folder-open.png" },
+    "_folder_data": { "iconPath": "../icons/folders/data.datastores/folder.png" },
+    "_folder_data_open": { "iconPath": "../icons/folders/data.datastores/folder-open.png" },
+    "_folder_font": { "iconPath": "../icons/folders/font.fonts/folder.png" },
+    "_folder_font_open": { "iconPath": "../icons/folders/font.fonts/folder-open.png" },
+    "_folder_git": { "iconPath": "../icons/folders/git/folder.png" },
+    "_folder_git_open": { "iconPath": "../icons/folders/git/folder-open.png" },
+    "_folder_github": { "iconPath": "../icons/folders/github/folder.png" },
+    "_folder_github_open": { "iconPath": "../icons/folders/github/folder-open.png" },
+    "_folder_linux": { "iconPath": "../icons/folders/linux.ubuntu.deb.debian.distro/folder.png" },
+    "_folder_linux_open": { "iconPath": "../icons/folders/linux.ubuntu.deb.debian.distro/folder-open.png" },
+    "_folder_node": { "iconPath": "../icons/folders/node/folder.png" },
+    "_folder_node_open": { "iconPath": "../icons/folders/node/folder-open.png" },
+    "_folder_repo": { "iconPath": "../icons/folders/repo.repository/folder.png" },
+    "_folder_repo_open": { "iconPath": "../icons/folders/repo.repository/folder-open.png" },
+    "_folder_main": { "iconPath": "../icons/folders/main/folder.png" },
+    "_folder_main_open": { "iconPath": "../icons/folders/main/folder-open.png" },
+    "_folder_preview": { "iconPath": "../icons/folders/preview/folder.png" },
+    "_folder_preview_open": { "iconPath": "../icons/folders/preview/folder-open.png" },
+    "_folder_admin": { "iconPath": "../icons/folders/admin.administration.admins/folder.png" },
+    "_folder_admin_open": { "iconPath": "../icons/folders/admin.administration.admins/folder-open.png" },
+    "_folder_bots": { "iconPath": "../icons/folders/bots.agents.ai.wtv/folder.png" },
+    "_folder_bots_open": { "iconPath": "../icons/folders/bots.agents.ai.wtv/folder-open.png" },
+    "_folder_front": { "iconPath": "../icons/folders/front.frontend.client/folder.png" },
+    "_folder_front_open": { "iconPath": "../icons/folders/front.frontend.client/folder-open.png" },
+    "_folder_images": { "iconPath": "../icons/folders/images.icons.imgs/folder.png" },
+    "_folder_images_open": { "iconPath": "../icons/folders/images.icons.imgs/folder-open.png" },
+    "_folder_media": { "iconPath": "../icons/folders/media.videos.video/folder.png" },
+    "_folder_media_open": { "iconPath": "../icons/folders/media.videos.video/folder-open.png" },
+    "_folder_audio": { "iconPath": "../icons/folders/audio.sfx.music.sound.sounds/folder.png" },
+    "_folder_audio_open": { "iconPath": "../icons/folders/audio.sfx.music.sound.sounds/folder-open.png" },
+    "_folder_settings": { "iconPath": "../icons/folders/settings.configs.configurations/folder.png" },
+    "_folder_settings_open": { "iconPath": "../icons/folders/settings.configs.configurations/folder-open.png" },
+    "_folder_src": { "iconPath": "../icons/folders/src.source/folder.png" },
+    "_folder_src_open": { "iconPath": "../icons/folders/src.source/folder-open.png" },
+    "_folder_utils": { "iconPath": "../icons/folders/utils/folder.png" },
+    "_folder_utils_open": { "iconPath": "../icons/folders/utils/folder-open.png" },
+    "_folder_backup": { "iconPath": "../icons/folders/backup/folder.png" },
+    "_folder_backup_open": { "iconPath": "../icons/folders/backup/folder-open.png" },
+    "_folder_commands": { "iconPath": "../icons/folders/commands.cmds.cmd.cli.command/folder.png" },
+    "_folder_commands_open": { "iconPath": "../icons/folders/commands.cmds.cmd.cli.command/folder-open.png" },
+    "_folder_secrets": { "iconPath": "../icons/folders/secrets.keys.passwords/folder.png" },
+    "_folder_secrets_open": { "iconPath": "../icons/folders/secrets.keys.passwords/folder-open.png" },
+    "_folder_vscode": { "iconPath": "../icons/folders/vscode/folder.png" },
+    "_folder_vscode_open": { "iconPath": "../icons/folders/vscode/folder-open.png" },
+    "_folder_website": { "iconPath": "../icons/folders/website.webpage.site/folder.png" },
+    "_folder_website_open": { "iconPath": "../icons/folders/website.webpage.site/folder-open.png" }
   },
+
   "file": "_default_file",
   "folder": "_folder",
   "folderExpanded": "_folder_open",
+
   "fileExtensions": {
     "c": "_c",
     "h": "_c",
@@ -568,6 +236,7 @@
     "htm": "_html",
     "css": "_css",
     "csv": "_csv",
+    "tsv": "_tsv",
     "gitignore": "_git",
     "gitattributes": "_git",
     "gitmodules": "_git",
@@ -597,6 +266,7 @@
     "fish": "_console",
     "command": "_console",
     "dockerfile": "_dockerfile",
+    "map": "_map",
     "java": "_java",
     "lua": "_lua",
     "php": "_php",
@@ -657,6 +327,7 @@
     "zig": "_zig",
     "zip": "_zip",
     "zipx": "_zip",
+    "7z": "_7z",
     "json": "_json",
     "jsonc": "_json",
     "yaml": "_yaml",
@@ -674,8 +345,75 @@
     "toml": "_toml",
     "vue": "_vue",
     "ini": "_ini",
-    "xml": "_xml"
+    "xml": "_xml",
+    "bat": "_bat",
+    "cmd": "_cmd",
+    "dll": "_dll",
+    "so": "_so",
+    "graphql": "_graphql",
+    "gql": "_graphql",
+    "proto": "_protobuf",
+    "wasm": "_wasm",
+    "class": "_java_class",
+    "jar": "_java_jar",
+    "d.ts": "_dts",
+    "db": "_sql",
+    "mdb": "_sql",
+    "accdb": "_sql",
+    "s3db": "_sql",
+    "sqlitedb": "_sql",
+    "asm": "_assembly",
+    "s": "_assembly",
+    "pem": "_certificate",
+    "crt": "_certificate",
+    "cer": "_certificate",
+    "der": "_certificate",
+    "p12": "_certificate",
+    "pfx": "_certificate",
+    "key": "_certificate",
+    "diff": "_diff",
+    "patch": "_diff",
+    "fs": "_fsharp",
+    "fsx": "_fsharp",
+    "fsi": "_fsharp",
+    "fsscript": "_fsharp",
+
+    "ejs": "_ejs",
+    "ex": "_elixir",
+    "exs": "_elixir",
+    "heex": "_elixir",
+    "eex": "_elixir",
+    "hs": "_haskell",
+    "lhs": "_haskell",
+    "jl": "_julia",
+    "xls": "_msexcel",
+    "xlsx": "_msexcel",
+    "xlsm": "_msexcel",
+    "xlsb": "_msexcel",
+    "doc": "_msword",
+    "docx": "_msword",
+    "docm": "_msword",
+    "m": "_objectivec",
+    "mm": "_objectivec",
+    "pas": "_pascal",
+    "pp": "_pascal",
+    "pl": "_perl",
+    "pm": "_perl",
+    "t": "_perl",
+    "scala": "_scala",
+    "sc": "_scala",
+    "tex": "_tex",
+    "ltx": "_tex",
+    "sty": "_tex",
+    "cls": "_tex",
+    "bib": "_tex",
+    "ttf": "_ttf",
+    "otf": "_ttf",
+    "woff": "_ttf",
+    "woff2": "_ttf",
+    "eot": "_ttf"
   },
+
   "fileNames": {
     ".gitignore": "_git",
     ".gitattributes": "_git",
@@ -801,8 +539,15 @@
     "extensions.json": "_vscode",
     "keybindings.json": "_vscode",
     "argv.json": "_vscode",
-    "product.json": "_vscode"
+    "product.json": "_vscode",
+    ".d.ts": "_dts",
+    "docker-compose.yml": "_dockerfile",
+    "docker-compose.yaml": "_dockerfile",
+    "jenkinsfile": "_jenkinsfile",
+    "patch.diff": "_diff",
+    "changes.diff": "_diff"
   },
+
   "folderNames": {
     ".github": "_folder_github",
     ".vscode": "_folder_vscode",
@@ -929,6 +674,7 @@
     "webpage": "_folder_website",
     "site": "_folder_website"
   },
+
   "folderNamesExpanded": {
     ".github": "_folder_github_open",
     ".vscode": "_folder_vscode_open",
@@ -1029,7 +775,7 @@
     "administrator": "_folder_admin_open",
     "administrators": "_folder_admin_open",
     "administration": "_folder_admin_open",
-    "admins": "_folder_admin",
+    "admins": "_folder_admin_open",
     "front": "_folder_front_open",
     "frontend": "_folder_front_open",
     "client": "_folder_front_open",
@@ -1055,6 +801,7 @@
     "webpage": "_folder_website_open",
     "site": "_folder_website_open"
   },
+
   "languageIds": {
     "c": "_c",
     "cpp": "_cpp",
@@ -1086,6 +833,24 @@
     "toml": "_toml",
     "vue": "_vue",
     "xml": "_xml",
-    "ini": "_ini"
+    "ini": "_ini",
+    "graphql": "_graphql",
+    "proto3": "_protobuf",
+    "protobuf": "_protobuf",
+    "bat": "_bat",
+    "dosbatch": "_bat",
+    "wasm": "_wasm",
+    "asm": "_assembly",
+    "fsharp": "_fsharp",
+    "elixir": "_elixir",
+    "haskell": "_haskell",
+    "julia": "_julia",
+    "objective-c": "_objectivec",
+    "objective-cpp": "_objectivec",
+    "pascal": "_pascal",
+    "perl": "_perl",
+    "scala": "_scala",
+    "tex": "_tex",
+    "latex": "_tex"
   }
 }
