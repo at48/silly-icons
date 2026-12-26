@@ -3,6 +3,8 @@ A collection of wonderfully silly, questionably professional, hand-drawn icons f
 
 Every single one of them contains the distinct vibe, adding a little bit of charm to your mundane work.
 
+**IN DEVELOPMENT. Icons are not finalised, and ugly icons will probably be changed. Please be patient.**
+
 ## Licensing
 All artwork is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en). The code (jsons and stuff) is all public domain.
 
