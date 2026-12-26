@@ -1,0 +1,5 @@
+# Ignore built builds.
+*.vsix
+
+# Ignore the stuff in the folders that are unnecessary and I don't need cluttering up the repo.
+preview.txt

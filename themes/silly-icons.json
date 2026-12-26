@@ -552,7 +552,7 @@
   "folderNames": {
     ".github": "_folder_github",
     ".vscode": "_folder_vscode",
-    ".vscode-test": "_vscode",
+    ".vscode-test": "_folder_vscode",
     "core": "_folder_core",
     "hooks": "_folder_hooks",
     "hook": "_folder_hooks",
@@ -621,6 +621,7 @@
     "datastores": "_folder_data",
     "font": "_folder_font",
     "fonts": "_folder_font",
+    ".git": "_folder_git",
     "git": "_folder_git",
     "linux": "_folder_linux",
     "ubuntu": "_folder_linux",
@@ -679,7 +680,7 @@
   "folderNamesExpanded": {
     ".github": "_folder_github_open",
     ".vscode": "_folder_vscode_open",
-    ".vscode-test": "_vscode",
+    ".vscode-test": "_folder_vscode_open",
     "core": "_folder_core_open",
     "hooks": "_folder_hooks_open",
     "hook": "_folder_hooks_open",
@@ -748,6 +749,7 @@
     "datastores": "_folder_data_open",
     "font": "_folder_font_open",
     "fonts": "_folder_font_open",
+    ".git": "_folder_git_open",
     "git": "_folder_git_open",
     "linux": "_folder_linux_open",
     "ubuntu": "_folder_linux_open",

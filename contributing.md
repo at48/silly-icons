@@ -32,7 +32,7 @@ node -e "const fs=require('fs'),path=require('path'); const p=JSON.parse(fs.read
 
 ## I wanna build my branch/fork into a VSIX file that can be applied and used in VSCode!
 
-Open the directory using Powershell with the package.json and license and stuff and type:
+Open the directory with the package.json and license stuff using Powershell and type:
 
 ```ps1
 npx.cmd @vscode/vsce package
@@ -40,4 +40,4 @@ npx.cmd @vscode/vsce package
 
 This creates a `.vsix` package in the project folder. Install it with **Extensions > ... > Install from VSIX...** to test it locally.
 
-And please test things to make sure they look acceptable before opening an issue!
+And please test things to make sure they look, not objectively utter garbage, before opening an issue!
